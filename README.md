@@ -2,6 +2,11 @@
 A NFC card with a USB-C hub built in
 
 ## Images
+### PCB
+<img width="430" height="300" alt="image" src="https://github.com/user-attachments/assets/f460fdaa-30af-4a9d-8523-ffac3f6a23a4" />
+
+### Schematic
+<img width="378" height="300" alt="image" src="https://github.com/user-attachments/assets/7f10f1d8-7f85-484c-badf-3eb5110a2c47" />
 
 
 ## Bom
