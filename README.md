@@ -1,5 +1,9 @@
 # WinterCard
-A NFC card with a USB-C hub built in
+A NFC card with a USB-C hub built in made for the Hack Club [Advent](https://advent.hackclub.com) event!\
+\
+<img width="336" height="200" alt="image" src="https://github.com/user-attachments/assets/f738bfa7-fc55-4bd0-b185-77dec9b84661" /><img width="336" height="200" alt="image" src="https://github.com/user-attachments/assets/d7005d70-0481-413a-b2c2-90e207bfb04e" />
+
+
 
 ## Images
 ### PCB
